@@ -1,0 +1,46 @@
+{
+  "title": "CIRR / CIRR-Hybrid benchmark for low-depth mitochondrial reference refinement",
+  "upload_type": "dataset",
+  "description": "Code, inputs and per-job records for the article 'Conservative Iterative Reference Refinement with Anchored Local Assembly for Low-Depth Mitochondrial Sequencing': research implementation, experiment runners, and records for the eleven-method main benchmark (229,680 jobs; 30 mammalian mitochondrial genomes, 870 ordered pairs, depths 1-8X, three replicates), the assembly/read-admission factorial, robustness controls and the seven-method NA07000 comparison. verify_archive.py checks file integrity and reproduce_summaries.py recomputes the main summaries (Python standard library only).",
+  "creators": [
+    {
+      "name": "Phisanbut, Nalina",
+      "affiliation": "Kasetsart University"
+    },
+    {
+      "name": "Nuchsiri, Poonsak",
+      "affiliation": "Kasetsart University"
+    },
+    {
+      "name": "Benchaphattharaworakul, Benchapol",
+      "affiliation": "Kasetsart University"
+    },
+    {
+      "name": "Piamsa-nga, Punpiti",
+      "affiliation": "Kasetsart University",
+      "orcid": "0000-0001-9730-3005"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "mitochondrial DNA",
+    "reference refinement",
+    "low sequencing depth",
+    "local assembly",
+    "benchmark"
+  ],
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/punpiti/cirr-benchmark/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25508147",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "software"
+    }
+  ]
+}

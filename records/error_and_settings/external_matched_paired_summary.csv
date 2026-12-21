@@ -1,0 +1,7 @@
+a,b,n,mean_f1_a_minus_b,wins_ties_losses
+Nucleoveq,CIRR,288,0.005887631610559859,"[121, 0, 167]"
+Nucleoveq,CIRR-Hybrid,288,-0.01355304581790209,"[50, 0, 238]"
+Nucleoveq,Reference,288,0.06193709883025262,"[286, 0, 2]"
+ARC,CIRR,54,-0.3510545316456957,"[5, 0, 49]"
+ARC,CIRR-Hybrid,54,-0.3717584047560419,"[2, 0, 52]"
+ARC,Reference,54,-0.2685729091576955,"[12, 0, 42]"

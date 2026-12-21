@@ -1,0 +1,8 @@
+{
+  "sample": "NA07000",
+  "source": "1000 Genomes Project 30X resequencing, ENA project PRJEB31736, run ERR3239279",
+  "file": "NA07000_chrM.bam (chrM slice of NA07000.final.cram; not redistributed)",
+  "retrieval": "implementation/strand-aware/scripts/extract_real_wgs_reads.sh",
+  "sha256": "d265d1b08d8e668928d5be8389ea435e305309622efb8e2ea1a7663eceeb54f3",
+  "truth": "implementation/strand-aware/analysis/real_reads_all_methods/truth/NA07000_1000G_phase3_chrMT.fasta"
+}

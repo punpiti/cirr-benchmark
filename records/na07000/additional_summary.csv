@@ -1,0 +1,7 @@
+reference,method,attempted,completed,mean_f1,mean_identity_pct
+Pan_troglodytes,CIRR,24,24,0.9789661828127588,92.64657573904587
+Pan_troglodytes,CIRR-Hybrid,24,24,0.9789661828127588,92.64657573904587
+Pan_troglodytes,BWA_kindel,24,19,0.1249595458673995,6.894508702868998
+Varecia_variegata,CIRR,24,24,0.9099662426632609,78.42666372234618
+Varecia_variegata,CIRR-Hybrid,24,24,0.9457795984449316,84.62296007110345
+Varecia_variegata,BWA_kindel,24,0,,

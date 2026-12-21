@@ -1,0 +1,9 @@
+level,metric,value
+job,n,2610
+job,spearman_newly_admitted_fraction_vs_C1_minus_C0_f1,0.8455614634016342
+job,spearman_strict_acceptance_fraction_vs_Nucleoveq_minus_H0_f1,-0.6178918811485856
+job,spearman_zero_depth_fraction_reduction_vs_C1_minus_C0_f1,0.9202063439367069
+pair,n,870
+pair,spearman_newly_admitted_fraction_vs_C1_minus_C0_f1,0.8727954820797778
+pair,spearman_strict_acceptance_fraction_vs_Nucleoveq_minus_H0_f1,-0.7326246752532682
+pair,spearman_zero_depth_fraction_reduction_vs_C1_minus_C0_f1,0.9261599474556578
